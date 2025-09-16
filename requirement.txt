@@ -1,0 +1,21 @@
+# Python version
+python==3.10
+
+# PyTorch + CUDA
+torch==2.3.0+cu12x       # Use cu12x for CUDA 12.x (replace 'x' with actual minor version)
+torchvision==0.18.0+cu12x
+torchaudio==2.3.0+cu12x
+
+# YOLOv8 / ultralytics
+ultralytics==8.0.148
+
+# Image processing
+opencv-python
+numpy
+matplotlib
+
+# YAML handling
+PyYAML
+
+# Optional: tqdm for progress bars
+tqdm

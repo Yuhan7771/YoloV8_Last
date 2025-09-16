@@ -1,0 +1,6 @@
+path: dataset/cracks  # dataset root path
+train: train/images
+val: test/images
+
+nc: 1  # number of classes
+names: ['crack']
